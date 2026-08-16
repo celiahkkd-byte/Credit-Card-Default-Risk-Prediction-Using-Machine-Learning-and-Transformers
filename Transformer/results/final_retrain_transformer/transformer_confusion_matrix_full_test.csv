@@ -1,0 +1,2 @@
+model,threshold,test_size,TN,FP,FN,TP,precision_default_1,recall_default_1,f1_default_1
+Final B1-4 Transformer,0.5,4500,2846,658,381,615,0.4831107619795758,0.6174698795180723,0.5420890260026443

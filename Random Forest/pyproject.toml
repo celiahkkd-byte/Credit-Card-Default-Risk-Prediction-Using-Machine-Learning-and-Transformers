@@ -1,0 +1,23 @@
+[project]
+name = "random-forest-credit-default"
+version = "0.1.0"
+description = "Random Forest models for credit card default prediction."
+authors = [
+    { name = "IFTE 0002 Group" }
+]
+readme = "README"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "matplotlib>=3.10.0",
+    "numpy>=2.2.0",
+    "optuna>=4.0.0",
+    "pandas>=2.2.0",
+    "scikit-learn>=1.6.0"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

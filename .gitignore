@@ -1,0 +1,32 @@
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Environment variables and local notebooks checkpoints
+.env
+.env.*
+.ipynb_checkpoints/
+
+# Large model checkpoints generated locally
+*.pt
+*.pth
+*.ckpt

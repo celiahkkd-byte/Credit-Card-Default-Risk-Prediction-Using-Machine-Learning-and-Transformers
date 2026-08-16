@@ -1,0 +1,56 @@
+Credit Card Default Prediction - Optimized Random Forest Report
+============================================================
+
+Optimization Configuration:
+  Method: Bayesian Optimization (Optuna TPE + Successive Halving)
+  Trials: 50
+  Cross-Validation: 5-Fold
+  Objective Metric: AUC
+
+Model Performance Comparison:
+------------------------------
+Comparison with Baseline:
+  AUC Improvement:      +0.0251
+  Accuracy Improvement: -0.0000
+------------------------------
+
+Best CV AUC Score: 0.7843
+
+Best Hyperparameters:
+  n_estimators: 177
+  max_depth: 14
+  min_samples_split: 11
+  min_samples_leaf: 19
+
+Independent Test Set Performance (15%):
+  Accuracy: 0.8167
+  AUC:      0.7821
+
+Detailed Classification Report:
+                precision    recall  f1-score   support
+
+No Default (0)     0.8372    0.9492    0.8897      3504
+   Default (1)     0.6622    0.3504    0.4583       996
+
+      accuracy                         0.8167      4500
+     macro avg     0.7497    0.6498    0.6740      4500
+  weighted avg     0.7984    0.8167    0.7942      4500
+
+Confusion Matrix:
+[[3326  178]
+ [ 647  349]]
+
+Top 10 Feature Importances:
+---------------------------------------------
+feature    importance
+    PAY_0 0.262967   
+    PAY_2 0.115451   
+    PAY_3 0.082091   
+    PAY_4 0.051230   
+LIMIT_BAL 0.040978   
+ PAY_AMT1 0.040388   
+    PAY_5 0.038199   
+    PAY_6 0.037080   
+BILL_AMT1 0.033141   
+ PAY_AMT2 0.031335   
+---------------------------------------------

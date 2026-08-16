@@ -1,0 +1,3 @@
+Setting,Best Validation AUC,Best Validation F1,Test AUC,Test F1,Accuracy,Precision,Recall,Best Epoch,Stopping Epoch,Total Time (s)
+BCE,0.776544,0.439486,0.781511,0.4476,0.818444,0.6853,0.332329,10,20,143.5455
+Weighted BCE,0.77649,0.529512,0.778126,0.52685,0.751333,0.455077,0.625502,17,27,204.4088

@@ -1,0 +1,42 @@
+Credit Card Default Prediction - RF Baseline Model Results
+============================================================
+
+Model: RandomForestClassifier (Default Parameters)
+Training Set Size (70%): 21000
+Validation Set Size (15%): 4500
+Test Set Size (15%): 4500
+Train Default Rate: 22.12%
+Validation Default Rate: 22.11%
+Test Default Rate: 22.13%
+
+Test Set Accuracy: 0.8167
+Test Set AUC: 0.7570
+
+Classification Report (Test Set):
+                precision    recall  f1-score   support
+
+No Default (0)     0.8418    0.9415    0.8889      3504
+   Default (1)     0.6472    0.3775    0.4769       996
+
+      accuracy                         0.8167      4500
+     macro avg     0.7445    0.6595    0.6829      4500
+  weighted avg     0.7987    0.8167    0.7977      4500
+
+Confusion Matrix:
+[[3299  205]
+ [ 620  376]]
+
+Top 10 Feature Importances:
+---------------------------------------------
+feature    importance
+    PAY_0 0.102932   
+      AGE 0.065782   
+LIMIT_BAL 0.059765   
+BILL_AMT1 0.059074   
+BILL_AMT2 0.054204   
+BILL_AMT3 0.050687   
+BILL_AMT6 0.050468   
+ PAY_AMT1 0.050234   
+BILL_AMT4 0.049999   
+BILL_AMT5 0.049018   
+---------------------------------------------
